@@ -1,6 +1,6 @@
 import styles from "./Header.module.css";
 import Button from "./Button";
-import { BRAND, WHATSAPP } from "../data";
+import { BRAND, WHATSAPP } from "@/data";
 
 export default function Header() {
   return (

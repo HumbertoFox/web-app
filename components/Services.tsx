@@ -1,6 +1,6 @@
 import styles from "./Services.module.css";
 import shared from "./shared.module.css";
-import { services } from "../data";
+import { services } from "@/data";
 
 export default function Services() {
   return (

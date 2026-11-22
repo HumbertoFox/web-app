@@ -1,6 +1,6 @@
 import styles from "./Contact.module.css";
 import Button from "./Button";
-import { BRAND, COPYRIGHT_YEAR, WHATSAPP } from "../data";
+import { BRAND, COPYRIGHT_YEAR, WHATSAPP } from "@/data";
 
 export default function Contact() {
   return (
