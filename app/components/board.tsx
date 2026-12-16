@@ -1,4 +1,4 @@
-import styles from "./Board.module.css";
+import styles from "./board.module.css";
 
 const dots: [number, number][] = [[40, 70], [40, 110], [40, 150], [440, 70], [440, 110], [440, 150], [220, 310], [260, 310], [240, 40]];
 

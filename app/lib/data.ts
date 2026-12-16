@@ -25,14 +25,14 @@ export const steps = [
 export const courses = [
   {
     level: "Nível 1",
-    name: "Reparo de notebook e placa de vídeo: base",
+    name: "Reparo de notebook e placa de vídeo: Básico",
     desc: "Para quem está começando na bancada e quer diagnosticar com segurança.",
     items: ["Uso de multímetro e fonte de bancada", "Leitura de esquemas elétricos", "Diagnóstico de curto e de falha de energia", "Troca de componentes SMD simples", "Limpeza e manutenção preventiva"],
     featured: false,
   },
   {
     level: "Nível 2",
-    name: "Reparo de notebook e placa de vídeo: avançado",
+    name: "Reparo de notebook e placa de vídeo: Avançado",
     desc: "Para quem já solda e quer resolver defeitos que outros técnicos recusam.",
     items: ["Microsoldagem e retrabalho em BGA", "Reballing de GPU e chipset", "Troca de memórias VRAM", "BIOS, EC e firmware", "Diagnóstico com termográfica e osciloscópio"],
     featured: true,
