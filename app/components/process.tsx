@@ -1,6 +1,6 @@
 import styles from "./process.module.css";
 import shared from "./shared.module.css";
-import { steps } from "@/app/lib/data";
+import { steps } from "@/app/data/data";
 
 export default function Process() {
   return (

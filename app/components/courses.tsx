@@ -1,7 +1,7 @@
 import styles from "./courses.module.css";
 import shared from "./shared.module.css";
 import Button from "./button";
-import { courses, WHATSAPP } from "@/app/lib/data";
+import { courses, WHATSAPP } from "@/app/data/data";
 
 function CheckIcon() {
   return (

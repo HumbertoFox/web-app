@@ -1,7 +1,7 @@
 import styles from "./hero.module.css";
 import Button from "./button";
 import Board from "./board";
-import { BRAND, WHATSAPP } from "@/app/lib/data";
+import { BRAND, WHATSAPP } from "@/app/data/data";
 
 export default function Hero() {
   return (
